@@ -179,5 +179,162 @@ window.serviceCatalog = [
       "Storefront Care — $349/month",
       "Storefront Support — $649/month"
     ]
+  },
+  {
+    "name": "Cybersecurity & defensive technology",
+    "services": [
+      "Cybersecurity readiness assessment",
+      "Authorized vulnerability assessment",
+      "Defensive threat intelligence",
+      "Security awareness curriculum",
+      "Incident response planning",
+      "Security policy documentation",
+      "Identity and access management design",
+      "Backup and disaster recovery planning",
+      "Secure remote work architecture",
+      "Security configuration review"
+    ]
+  },
+  {
+    "name": "Digital forensics & evidence management",
+    "services": [
+      "Digital evidence preservation planning",
+      "Authorized digital artifact analysis",
+      "Digital investigation workflow development",
+      "Metadata and document provenance analysis",
+      "Chronology and timeline reconstruction",
+      "Evidence indexing and searchable case repositories",
+      "Disinformation and source credibility research"
+    ]
+  },
+  {
+    "name": "Geospatial intelligence & mapping",
+    "services": [
+      "Custom GIS application development",
+      "Geospatial data analysis",
+      "Interactive public information maps",
+      "Field data collection mapping systems",
+      "Geospatial dashboard development",
+      "Site suitability desktop research",
+      "Satellite and aerial imagery interpretation"
+    ]
+  },
+  {
+    "name": "Radio, communications & field operations",
+    "services": [
+      "Radio communications planning",
+      "Radio operator training materials",
+      "Emergency communications workflow design",
+      "Communications equipment comparison",
+      "Amateur radio educational resources",
+      "Field communications documentation",
+      "Offline emergency reference systems",
+      "Communications exercise and tabletop design"
+    ]
+  },
+  {
+    "name": "Digital fabrication & product development",
+    "services": [
+      "CAD design and modeling",
+      "3D printing and small-batch fabrication",
+      "Custom enclosures and mounting solutions",
+      "Rapid functional prototyping",
+      "Design-for-manufacturing review",
+      "Product assembly documentation",
+      "Custom jigs and fixtures",
+      "Digital fabrication training"
+    ]
+  },
+  {
+    "name": "Product evaluation & technical media",
+    "services": [
+      "Independent product evaluation",
+      "Comparative equipment testing",
+      "Technical product demonstrations",
+      "Product education content",
+      "Product photography and visual documentation",
+      "Technical review writing",
+      "Interactive product guides",
+      "Manufacturer feedback and usability reports"
+    ]
+  },
+  {
+    "name": "Policy, advocacy & public information",
+    "services": [
+      "Legislative tracking and analysis",
+      "Regulatory comment research support",
+      "Public policy research briefs",
+      "Public information campaign development",
+      "Stakeholder mapping",
+      "Public meeting documentation",
+      "Public records request research support",
+      "Nonprofit program planning"
+    ]
+  },
+  {
+    "name": "Data engineering & information management",
+    "services": [
+      "Data cleaning and normalization",
+      "Spreadsheet automation",
+      "Data migration and transformation",
+      "API data integration",
+      "Public data collection systems",
+      "Searchable document repositories",
+      "Data quality audits",
+      "Custom reporting pipelines",
+      "Data visualization and executive reporting",
+      "Digital archive organization"
+    ]
+  },
+  {
+    "name": "Commerce, logistics & procurement",
+    "services": [
+      "Wholesale supplier discovery",
+      "Product catalog enrichment",
+      "Inventory feed integration",
+      "Order workflow automation",
+      "Retail merchandising strategy",
+      "Vendor onboarding systems",
+      "Warehouse workflow design",
+      "Equipment sourcing and comparison",
+      "Procurement opportunity tracking",
+      "Bid document organization"
+    ]
+  },
+  {
+    "name": "Accessibility & inclusive technology",
+    "services": [
+      "Accessible interface design",
+      "Assistive technology needs discovery",
+      "Accessible document remediation",
+      "Inclusive learning material development",
+      "Accessible kiosk interface design",
+      "Adaptive workspace technology research",
+      "Accessibility testing and improvement planning"
+    ]
+  },
+  {
+    "name": "Professional creative & administrative services",
+    "services": [
+      "Brand identity development",
+      "Professional portfolio and media kit design",
+      "Presentation and pitch deck development",
+      "Technical copywriting",
+      "Business document design",
+      "Digital publishing and knowledge base creation",
+      "Professional research assistance"
+    ]
+  },
+  {
+    "name": "Mississippi notary services",
+    "services": [
+      "Notarial acknowledgment inquiries",
+      "Jurat and oath administration inquiries",
+      "Affidavit notarization inquiries",
+      "Business document notarization inquiries",
+      "Personal document notarization inquiries",
+      "In-person notary appointment inquiries",
+      "Mobile notary availability inquiries"
+    ]
   }
 ];
