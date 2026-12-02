@@ -1,1 +1,11 @@
 .buy-service-link{display:inline-flex!important;align-items:center;justify-content:center;gap:7px;background:#233d3b!important;color:#fff!important;border:1px solid #233d3b;border-radius:5px;padding:10px 13px!important;white-space:nowrap;text-decoration:none;font-size:13px;font-weight:700}.buy-service-link:hover{background:#347a80!important}.buy-service-link svg{flex:none}.nav-links{gap:clamp(10px,1.3vw,24px)}@media(min-width:721px) and (max-width:1050px){.nav-shell{height:auto!important;min-height:88px;gap:16px;padding:15px 0}.nav-links{flex-wrap:wrap;justify-content:flex-end}}
+/* Compact desktop navigation; preserve the existing mobile menu. */
+@media (min-width:1061px){
+.dl-page header .shell.nav,.site-header .nav-shell{gap:16px}
+.dl-page header .brand,.site-header .brand{flex-shrink:0;white-space:nowrap}
+.dl-page header .links,.site-header .nav-links{flex-wrap:nowrap;align-items:center;justify-content:flex-end;gap:clamp(7px,.85vw,13px)}
+.dl-page header .links>a,.site-header .nav-links>a{font-size:clamp(10px,.85vw,11px);letter-spacing:.025em;white-space:nowrap;flex-shrink:0}
+.dl-page header .links>a.buy-service-link,.site-header .nav-links>a.buy-service-link{padding:9px 10px!important;gap:5px}
+.site-header .nav-links>.nav-cta{padding:9px 10px}
+.site-header .nav-cta span{margin-left:4px}
+}
