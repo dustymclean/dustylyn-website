@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://dustylyn.com/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://dustylyn.com/about/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://dustylyn.com/projects/</loc></url>
@@ -19,7 +19,7 @@
   <url><loc>https://dustylyn.com/brands/</loc></url>
   <url><loc>https://dustylyn.com/buy-services/</loc></url>
   <url><loc>https://dustylyn.com/my-story/</loc><lastmod>2026-12-28</lastmod></url>
-<url><loc>https://dustylyn.com/writings/</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://dustylyn.com/writings/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://dustylyn.com/client-work/</loc></url>
   <url><loc>https://dustylyn.com/capabilities/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://dustylyn.com/professional-record/</loc><lastmod>2026-12-28</lastmod></url>
@@ -325,25 +325,38 @@
   <url><loc>https://dustylyn.com/capabilities/radio-communications-fundamentals-tutoring/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://dustylyn.com/capabilities/custom-training-slide-deck-or-workbook/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://dustylyn.com/capabilities/course-and-assessment-design/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://dustylyn.com/writings/cannalliance/edition-01/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://dustylyn.com/writings/cannalliance/edition-02/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://dustylyn.com/writings/cannalliance/edition-03/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://dustylyn.com/writings/cannalliance/edition-04/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://dustylyn.com/writings/cannalliance/edition-05/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://dustylyn.com/writings/cannalliance/edition-06/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://dustylyn.com/writings/cannalliance/edition-07/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://dustylyn.com/writings/cannalliance/edition-08/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://dustylyn.com/writings/cannalliance/edition-09/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://dustylyn.com/writings/cannalliance/edition-10/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://dustylyn.com/writings/cannalliance/edition-11/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://dustylyn.com/writings/cannalliance/edition-12/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://dustylyn.com/writings/cannalliance/edition-13/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://dustylyn.com/writings/cannalliance/edition-14/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://dustylyn.com/writings/cannalliance/edition-15/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://dustylyn.com/writings/lessons-learned/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://dustylyn.com/writings/lessons-learned/the-man-who-took-my-word/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://dustylyn.com/writings/lessons-learned/the-things-i-carry-from-phone-to-phone/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://dustylyn.com/writings/pixies-nightly-drawing/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://dustylyn.com/writings/cannalliance/daily-2026-12-29/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/edition-01/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/edition-01/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/edition-02/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/edition-02/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/edition-03/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/edition-03/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/edition-04/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/edition-04/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/edition-05/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/edition-05/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/edition-06/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/edition-06/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/edition-07/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/edition-07/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/edition-08/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/edition-08/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/edition-09/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/edition-09/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/edition-10/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/edition-10/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/edition-11/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/edition-11/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/edition-12/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/edition-12/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/edition-13/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/edition-13/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/edition-14/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/edition-14/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/edition-15/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/edition-15/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/daily-2026-12-29/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/daily-2026-12-29/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/edition-17/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/edition-17/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/edition-18/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/edition-18/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/edition-19/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/edition-19/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/edition-20/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/edition-20/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/edition-21/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/edition-21/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/edition-22/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/edition-22/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/edition-23/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/edition-23/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/edition-24/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/edition-24/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/edition-25/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/edition-25/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/edition-26/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/edition-26/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/edition-27/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/edition-27/share.png</image:loc></image:image></url>
+  <url><loc>https://dustylyn.com/writings/cannalliance/edition-28/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://dustylyn.com/writings/cannalliance/edition-28/share.png</image:loc></image:image></url>
 </urlset>
 
